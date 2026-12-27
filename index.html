@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Seuls ces sites ont le droit de charger quelque chose ici : protège les visiteurs -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://w.soundcloud.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://i.ytimg.com; frame-src https://w.soundcloud.com https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Lkali###</title>
+<meta name="description" content="Music, videos and live dates by Lkali###.">
+<meta property="og:title" content="Lkali###">
+<meta property="og:description" content="Music, videos and live dates by Lkali###.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="images/logo-petit.png" type="image/png">
+<script src="reglages.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Les formes 3D, dessinées une fois et réutilisées partout -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="relief" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="flou"/>
+      <feSpecularLighting in="flou" surfaceScale="7" specularConstant="1" specularExponent="32" lighting-color="#fff" result="lum">
+        <feDistantLight azimuth="235" elevation="36"/>
+      </feSpecularLighting>
+      <feGaussianBlur in="lum" stdDeviation="1.2" result="lum"/>
+      <feComposite in="lum" in2="SourceAlpha" operator="in" result="lum"/>
+      <feOffset in="SourceAlpha" dx="-5" dy="-6" result="dec"/>
+      <feComposite in="SourceAlpha" in2="dec" operator="out" result="bord"/>
+      <feGaussianBlur in="bord" stdDeviation="4" result="bord"/>
+      <feComposite in="bord" in2="SourceAlpha" operator="in" result="bord"/>
+      <feColorMatrix in="bord" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 .08  0 0 0 .85 0" result="bord"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="bord"/><feMergeNode in="lum"/></feMerge>
+    </filter>
+    <g id="i-reglages" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/></g>
+    <path id="i-fermer" d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Le bouton Listen, redessiné d'après ton 006 sur Affinity -->
+    <linearGradient id="b-pic" gradientUnits="userSpaceOnUse" x1="512" y1="222" x2="512" y2="500"><stop offset="0" stop-color="#f0402c"/><stop offset=".22" stop-color="#ffa51f"/><stop offset=".5" stop-color="#eaff2e"/><stop offset=".78" stop-color="#a58cc8"/><stop offset="1" stop-color="#4a22b8"/></linearGradient>
+    <linearGradient id="b-rose"><stop offset="0" stop-color="#cf2fea"/><stop offset=".45" stop-color="#e58bf5"/><stop offset=".85" stop-color="#fff"/></linearGradient>
+    <linearGradient id="b-disque"><stop offset="0" stop-color="#7a10c4"/><stop offset=".35" stop-color="#c763f2"/><stop offset=".75" stop-color="#fff"/></linearGradient>
+    <linearGradient id="b-ombre" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#2a0a5c" stop-opacity="0"/><stop offset="1" stop-color="#2a0a5c" stop-opacity=".75"/></linearGradient>
+    <linearGradient id="b-reflet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <path id="b-un-pic" d="M512 222L526 500Q512 512 498 500Z" fill="url(#b-pic)"/>
+    <g id="b-pics"><use href="#b-un-pic"/><use href="#b-un-pic" transform="rotate(72 512 567)"/><use href="#b-un-pic" transform="rotate(144 512 567)"/><use href="#b-un-pic" transform="rotate(216 512 567)"/><use href="#b-un-pic" transform="rotate(288 512 567)"/></g>
+    <g id="b-corps">
+      <path d="M104 686C240 640 400 648 512 648S784 640 920 686C784 728 640 726 512 726S240 728 104 686Z" fill="url(#b-disque)"/>
+      <path d="M104 686C240 640 400 648 512 648S784 640 920 686C784 728 640 726 512 726S240 728 104 686Z" fill="url(#b-ombre)"/>
+      <ellipse cx="512" cy="567" rx="182" ry="118" fill="#2a0a5c" opacity=".45" transform="translate(0 9)"/>
+      <ellipse cx="512" cy="567" rx="180" ry="116" fill="url(#b-rose)"/><ellipse cx="512" cy="567" rx="180" ry="116" fill="url(#b-ombre)"/>
+      <ellipse cx="500" cy="498" rx="126" ry="34" fill="url(#b-reflet)"/>
+    </g>
+    <path id="p0" d="M100 12C118 60 140 62 186 56C150 88 148 108 178 160C130 138 112 142 84 188C80 140 64 124 14 120C58 98 66 82 50 34C78 56 90 50 100 12Z"/>
+    <path id="p1" d="M30 30C80 10 120 40 170 22C182 50 130 60 134 96C138 130 190 130 176 168C150 192 90 186 60 176C30 160 70 130 62 100C56 74 20 62 30 30Z"/>
+    <path id="p2" d="M10 120C60 126 110 110 150 60C150 90 166 100 194 96C160 130 120 170 96 190C100 160 60 140 10 120Z"/>
+    <path id="p3" fill-rule="evenodd" d="M100 20C160 20 186 60 180 110C174 160 140 184 92 180C40 176 14 140 22 90C28 46 56 20 100 20ZM104 70C80 70 66 88 70 108C74 128 96 134 114 126C134 116 136 72 104 70Z"/>
+    <path id="p4" d="M40 180C50 110 90 80 160 14C150 60 190 70 170 110C150 140 128 120 118 160C90 146 70 160 40 180Z"/>
+    <path id="p5" d="M60 20C90 14 96 50 100 76C110 50 150 30 172 54C186 80 150 92 126 100C156 110 190 140 166 168C140 186 114 150 102 124C92 150 60 188 34 164C16 140 50 112 76 100C48 92 14 76 26 48C34 34 46 22 60 20Z"/>
+  </defs>
+</svg>
+
+<header>
+  <div class="formes" aria-hidden="true">
+    <svg class="f1" viewBox="0 0 200 200"><use href="#p1" fill="#a64fd0" filter="url(#relief)"/></svg>
+    <svg class="f2" viewBox="0 0 200 200"><use href="#p2" fill="#3f9a58" filter="url(#relief)"/></svg>
+    <svg class="f3" viewBox="0 0 200 200"><use href="#p4" fill="#3fd9e6" filter="url(#relief)"/></svg>
+    <svg class="f4" viewBox="0 0 200 200"><use href="#p5" fill="#5250f5" filter="url(#relief)"/></svg>
+    <img class="fleur" src="images/logo.png" alt="">
+  </div>
+  <div class="qui">
+    <p class="nom" translate="no"><a href="#/" aria-label="Lkali"><span style="--i:0">L</span><span style="--i:1">k</span><span style="--i:2">a</span><span style="--i:3">l</span><span style="--i:4">i</span></a><button id="dieses" type="button" aria-label="###"><span style="--i:5"><i>#</i><b>#</b></span><span style="--i:6"><i>#</i><b>#</b></span><span style="--i:7"><i>#</i><b>#</b></span></button></p>
+  </div>
+</header>
+
+<main id="contenu">
+  <noscript>Turn on JavaScript to see the music, or go to <a href="https://soundcloud.com/lkali333">SoundCloud</a>.</noscript>
+</main>
+
+<div id="lecteur" role="region" data-label="lecteur" aria-label="Player" hidden>
+  <div class="l-son">
+    <img id="l-cover" src="images/logo-petit.png" alt="" width="54" height="54">
+    <div translate="no"><strong id="l-titre"></strong><span id="l-sous"></span></div>
+  </div>
+  <div class="l-boutons">
+    <button id="l-avant" class="rond" type="button" data-label="precedent"><svg viewBox="0 0 24 24"><path d="M6 5h2.5v14H6zM19 5v14L9.5 12z"/></svg></button>
+    <button id="l-play" class="rond" type="button"><svg viewBox="0 0 24 24"><path class="i-play" d="M8 4.5v15l12-7.5z"/><path class="i-pause" d="M6.5 5h4v14h-4zM13.5 5h4v14h-4z"/></svg></button>
+    <button id="l-apres" class="rond" type="button" data-label="suivant"><svg viewBox="0 0 24 24"><path d="M15.5 5H18v14h-2.5zM5 5v14l9.5-7z"/></svg></button>
+  </div>
+  <div class="l-avance">
+    <span id="l-temps">0:00</span>
+    <input id="l-barre" type="range" min="0" max="1" value="0" step="1000" data-label="avancer">
+    <span id="l-duree"></span>
+  </div>
+  <div class="l-vol">
+    <button id="l-muet" class="rond" type="button"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4.5v-15L8 9z"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="i-ondes" d="M16 8.5q3 3.5 0 7M18.5 6q5 6 0 12"/><path class="i-croix" d="M16.5 9.5l5 5M21.5 9.5l-5 5"/></g></svg></button>
+    <input id="l-volume" type="range" min="0" max="100" value="80" data-label="volume">
+  </div>
+  <a id="l-lien" href="https://soundcloud.com/lkali333" target="_blank" rel="noopener">SoundCloud</a>
+  <button id="l-reglages" class="rond" type="button" data-label="reglages"><svg viewBox="0 0 24 24"><use href="#i-reglages"/></svg></button>
+  <button id="l-fermer" class="rond" type="button" data-label="fermer"><svg viewBox="0 0 24 24"><use href="#i-fermer"/></svg></button>
+  <iframe id="l-cadre" title="SoundCloud" allow="autoplay" tabindex="-1" aria-hidden="true"></iframe>
+</div>
+
+<button id="r-ouvrir" class="rond" type="button" data-label="reglages" aria-expanded="false" aria-controls="reglages"><svg viewBox="0 0 24 24"><use href="#i-reglages"/></svg></button>
+<div id="reglages" role="dialog" data-label="reglages" tabindex="-1" hidden>
+  <div class="r-tete"><h2 data-t="reglages">Settings</h2><button id="r-fermer" class="rond" type="button" data-label="fermer"><svg viewBox="0 0 24 24"><use href="#i-fermer"/></svg></button></div>
+  <fieldset><legend data-t="apparence">Appearance</legend><div class="choix">
+    <label><input type="radio" name="mode" value="auto"><span data-t="auto">Auto</span></label>
+    <label><input type="radio" name="mode" value="light"><span data-t="clair">Light</span></label>
+    <label><input type="radio" name="mode" value="dark"><span data-t="sombre">Dark</span></label>
+  </div></fieldset>
+  <fieldset><legend data-t="theme">Theme</legend><div id="r-themes"></div></fieldset>
+  <label id="r-perso-ligne" class="r-ligne" hidden><span class="r-nom" data-t="perso">Custom color</span><input id="r-perso" type="color"></label>
+  <fieldset><legend data-t="lecteur">Player</legend><div class="choix">
+    <label><input type="radio" name="lecteur" value="floating"><span data-t="flottant">Floating</span></label>
+    <label><input type="radio" name="lecteur" value="bar"><span data-t="barre">Bar</span></label>
+    <label><input type="radio" name="lecteur" value="mini"><span data-t="mini">Mini</span></label>
+  </div></fieldset>
+  <label class="r-ligne"><span class="r-nom" data-t="transparence">Transparency</span><input id="r-transparence" type="range" min="0" max="80" step="5"></label>
+  <label class="r-ligne"><span class="r-nom" data-t="flou">Blur</span><input id="r-flou" type="checkbox"></label>
+  <label class="r-ligne"><span class="r-nom" data-t="anim">Animations</span><input id="r-anim" type="checkbox"></label>
+  <label class="r-ligne"><span class="r-nom" data-t="langue">Language</span><select id="r-langue" translate="no"></select></label>
+  <button id="r-defaut" type="button" data-t="defaut">Reset</button>
+</div>
+
+<script src="contenu.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
