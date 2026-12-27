@@ -10,7 +10,7 @@
 
    Ces infos se traduisent toutes seules dans la langue du visiteur (toutes facultatives) :
    avec   : ["WinR8", "yujii²¹"]
-   prod   : "fleure"
+   prod   : "Fleure"
    format : "Album" ou "EP"
    titres : 15 (le nombre de titres)
    extrait: "ANIMA" (pour un clip, le projet d'ou vient le son)
@@ -67,7 +67,7 @@ const ENTREES = [
     titre: "MINDSARCHIVES23",
     format: "Album",
     titres: 15,
-    avec: ["WinR8", "yujii²¹"],
+    avec: ["WinR8", "Fleure", "yujii²¹"],
     lien: "https://soundcloud.com/lkali333/sets/mindsarchives",
     image: "images/mindsarchives.jpg",
   },
@@ -76,7 +76,7 @@ const ENTREES = [
     date: "2026-12-10",
     titre: "11,43 / @winR8",
     avec: ["WinR8"],
-    prod: "fleure",
+    prod: "Fleure",
     lien: "https://soundcloud.com/lkali333/11-43-w-winr",
     image: "images/11-43-w-winr.jpg",
   },
@@ -84,7 +84,7 @@ const ENTREES = [
     type: "son",
     date: "2026-12-06",
     titre: "TRAUMADUMP",
-    prod: "fleure",
+    prod: "Fleure",
     lien: "https://soundcloud.com/lkali333/traumadump-fleure",
     image: "images/traumadump-fleure.jpg",
   },
@@ -93,7 +93,7 @@ const ENTREES = [
     date: "2026-11-26",
     titre: "trey*3 / @winR8",
     avec: ["WinR8"],
-    prod: "fleure",
+    prod: "Fleure",
     lien: "https://soundcloud.com/lkali333/trey-3-w-winr8-fleure",
     image: "images/trey-3-w-winr8-fleure.jpg",
   },
@@ -101,7 +101,7 @@ const ENTREES = [
     type: "son",
     date: "2026-11-19",
     titre: "boogiedown",
-    prod: "fleure",
+    prod: "Fleure",
     lien: "https://soundcloud.com/lkali333/boogiedown-fleure",
     image: "images/boogiedown-fleure.jpg",
   },
@@ -117,7 +117,7 @@ const ENTREES = [
     type: "son",
     date: "2026-08-26",
     titre: "NEED2SLEEP",
-    prod: "fleure",
+    prod: "Fleure",
     lien: "https://soundcloud.com/lkali333/need2sleep-fleure",
     image: "images/need2sleep-fleure.jpg",
   },
